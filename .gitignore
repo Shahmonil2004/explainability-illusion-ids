@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+# raw datasets and the working copies made by setup_workspace.py
+code/data/
+code/logs/
+code/results/
+code/visuals/

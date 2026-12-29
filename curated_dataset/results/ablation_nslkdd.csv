@@ -1,0 +1,5 @@
+variant,n_evaluated,AUROC,macro_F1,n_fallback_parse,mean_latency_ms
+P1_zero_shot,500,0.792134,0.78151,0,3458.53
+P2_cot,500,0.458269,0.461806,94,90863.79
+P3_few_shot,500,0.712898,0.712651,0,1431.8
+P4_structured,500,0.611082,0.551949,0,1557.27

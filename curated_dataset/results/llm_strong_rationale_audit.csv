@@ -1,0 +1,25 @@
+flow_id,y_true,label,protocol,rationale,mentions_actual_protocol
+D_M:4601,0,normal,tcp,"The short duration and small data transfer suggest it might be a quick, possibly malicious request, but the login status indicates active user activity.",False
+D_M:496,1,apache2,tcp,"High REJ error rate, RSTR flag, and unusual duration suggest malicious activity.",False
+D_M:1284,1,apache2,tcp,"High REJ error rate, RSTR flag, and a large number of connections to the same service within a short time.",False
+D_M:5006,0,normal,udp,"The connection flag SF, high frequency of connections, and the short duration with minimal data exchange suggest potential malicious activity.",False
+D_M:2597,1,apache2,tcp,High connection flag RSTR and a large number of REJ connections suggest potential malicious activity.,False
+D_M:7908,0,normal,tcp,The connection is very short-lived and the high frequency of connections to the same service suggest potential scanning behavior.,False
+D_M:12933,0,normal,udp,"The short duration and small data transfer suggest it might be a scan or probe, but the specific flags and high connection frequency to the same service are concerning.",False
+D_M:2480,1,mscan,tcp,High REJ error rate and RSTO flag suggest an attempt to disrupt the service.,False
+D_M:7613,0,normal,tcp,"The connection flag SF and the short duration with a high data transfer ratio suggest potential malicious activity, but the low number of connections and no failed login attempts reduce confidence.",False
+D_M:1776,1,mscan,tcp,"The extremely short duration and lack of data transfer are unusual for typical telnet usage, suggesting potential scanning or probing activity.",False
+D_M:9346,0,normal,tcp,"The connection flag SF and the short duration with a large data discrepancy suggest potential malicious activity, but the low number of connections to the same service makes it less likely.",False
+D_M:4831,0,normal,tcp,"The connection is very short and the large disparity in byte transfer suggests potential malicious activity, but the login status does not indicate any immediate threat.",False
+D_M:12072,0,normal,udp,"The short duration and low data transfer suggest it might be a scanning activity, which is often associated with malicious intent.",False
+D_M:8479,0,normal,tcp,The connection flag SF and the short duration of the connection could indicate a potential scanning activity.,False
+D_M:11310,0,normal,tcp,"The connection is very short and the flags suggest an unusual pattern, but the low byte transfer and login status do not strongly indicate malicious activity.",False
+D_M:12412,0,normal,tcp,The connection is very short-lived and the high frequency of connections to the same service suggest potential scanning behavior.,False
+D_M:9852,0,normal,tcp,The connection flag SF and high frequency of connections to the same service suggest potential malicious activity.,False
+D_M:10643,0,normal,tcp,"The connection flags 'SF' and the short duration with a high data transfer rate suggest potential malicious activity, but the low number of connections and no failed login attempts reduce confidence.",False
+D_M:10989,0,normal,tcp,The connection flags 'SF' and the high frequency of connections to the same service suggest potential scanning or probing activity.,False
+D_M:10556,0,normal,tcp,The connection is very short and the high frequency of connections to the same service could indicate scanning or probing activity.,False
+D_M:3033,1,mscan,tcp,"The extremely short duration and lack of data transfer are unusual for typical POP3 traffic, suggesting potential malicious activity.",False
+D_M:1800,1,mscan,tcp,"The RSTO flag and the short duration of the connection with minimal data exchange suggest potential malicious activity, but the low volume of recent connections to similar services reduces the likelihood.",False
+D_M:12746,0,normal,tcp,"The connection was very short and sent a large amount of data, which could indicate an attempted FTP data transfer that might be malicious.",False
+D_M:5281,0,normal,tcp,"The connection flag SF and the short duration with minimal data exchange suggest potential malicious activity, but the login status being logged in with no failed attempts reduces confidence.",False

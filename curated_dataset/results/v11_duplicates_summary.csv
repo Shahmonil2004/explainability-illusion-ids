@@ -1,0 +1,2 @@
+snmpgetattack_n,exact_duplicates,duplicate_of_DN,duplicate_of_train,non_duplicate_n,unique_dup_rows_all_types,dup_pct_of_DZ,max_abs_delta_AUROC,max_abs_delta_recall
+178,72,54,28,106,79,2.1066666666666665,0.0047386379544165,0.0075160628348315

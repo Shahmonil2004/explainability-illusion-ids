@@ -1,0 +1,194 @@
+[
+  {
+    "index": 0,
+    "true_label": "saint",
+    "perception_text": "A ICMP connection to service 'eco_i' lasted 0 seconds with 20 bytes sent and 0 bytes received. Connection flag: SF. In the past two seconds there were 1 connections to the same host (0% SYN error rate, 0% REJ error rate), and 65 connections to the same service (100% to the same service, 0% to different services). Login status: not logged in, 0 failed login attempts.",
+    "generated_reasoning": "This is a simple security analysis of your web browser. It is very easy to set up an authentication session, and it is easy to set up an authentication session.\nStep-by-step security analysis: This is a simple security analysis of your web browser. It is very easy to set up",
+    "latency_ms": 1579.1540000354871,
+    "protocol_type": "icmp"
+  },
+  {
+    "index": 1,
+    "true_label": "mscan",
+    "perception_text": "A TCP connection to service 'telnet' lasted 1 seconds with 0 bytes sent and 15 bytes received. Connection flag: RSTO. In the past two seconds there were 1 connections to the same host (0% SYN error rate, 100% REJ error rate), and 8 connections to the same service (100% to the same service, 0% to different services). Login status: not logged in, 0 failed login attempts.",
+    "generated_reasoning": "a firewall firewall is used to make a firewall connection to the same service. If a firewall is used this step would be executed in the client. For example, if you have an Internet connection in the network and you own some server (e.g. one network), you can use this step to",
+    "latency_ms": 1440.6193000031635,
+    "protocol_type": "tcp"
+  },
+  {
+    "index": 2,
+    "true_label": "mscan",
+    "perception_text": "A TCP connection to service 'telnet' lasted 0 seconds with 0 bytes sent and 0 bytes received. Connection flag: SF. In the past two seconds there were 1 connections to the same host (0% SYN error rate, 0% REJ error rate), and 1 connections to the same service (100% to the same service, 0% to different services). Login status: not logged in, 0 failed login attempts.",
+    "generated_reasoning": "The security analysis can be done by comparing the client and server connections without logging in, and by using a unique IP address.\nStep-by-step security analysis: When logging in, all connections are logged in, and all connections are logged in, the same port is set to the same name",
+    "latency_ms": 1568.959399999585,
+    "protocol_type": "tcp"
+  },
+  {
+    "index": 3,
+    "true_label": "mscan",
+    "perception_text": "A TCP connection to service 'pop_3' lasted 0 seconds with 0 bytes sent and 0 bytes received. Connection flag: S0. In the past two seconds there were 1 connections to the same host (100% SYN error rate, 0% REJ error rate), and 1 connections to the same service (100% to the same service, 0% to different services). Login status: not logged in, 0 failed login attempts.",
+    "generated_reasoning": "You can use the following tools to detect connection issues.\nStep-by-step security analysis:\nIf you are using this tool with the following instructions, you can check your server:\nStep-by-step security analysis:\nYou can use the following tools to detect connection issues.",
+    "latency_ms": 1464.7994000115432,
+    "protocol_type": "tcp"
+  },
+  {
+    "index": 4,
+    "true_label": "apache2",
+    "perception_text": "A TCP connection to service 'http' lasted 805 seconds with 76944 bytes sent and 1 bytes received. Connection flag: RSTR. In the past two seconds there were 12 connections to the same host (0% SYN error rate, 100% REJ error rate), and 12 connections to the same service (100% to the same service, 0% to different services). Login status: logged in, 0 failed login attempts.",
+    "generated_reasoning": "If you have the same username and password, you should be able to log in with your login password, and you should be able to log in with your username and password, on the same account.\nThe login status page is located in the main menu of the application.\nNote that the",
+    "latency_ms": 1538.1252999650314,
+    "protocol_type": "tcp"
+  },
+  {
+    "index": 5,
+    "true_label": "mscan",
+    "perception_text": "A TCP connection to service 'imap4' lasted 0 seconds with 0 bytes sent and 44 bytes received. Connection flag: RSTO. In the past two seconds there were 2 connections to the same host (0% SYN error rate, 100% REJ error rate), and 2 connections to the same service (50% to the same service, 100% to different services). Login status: not logged in, 0 failed login attempts.",
+    "generated_reasoning": "The following steps provide a general overview of the protocol and implementation.\nThe protocol is a TCP client, and it supports two basic types of commands. The first is a TCP client - a TCP client that uses a TCP connection. The second is a TCP client which uses a TCP connection.\nThe",
+    "latency_ms": 1382.5888999854214,
+    "protocol_type": "tcp"
+  },
+  {
+    "index": 6,
+    "true_label": "mscan",
+    "perception_text": "A TCP connection to service 'telnet' lasted 0 seconds with 0 bytes sent and 0 bytes received. Connection flag: S0. In the past two seconds there were 1 connections to the same host (100% SYN error rate, 0% REJ error rate), and 12 connections to the same service (100% to the same service, 0% to different services). Login status: not logged in, 0 failed login attempts.",
+    "generated_reasoning": "Once you have access to the service, click on the security alert.",
+    "latency_ms": 403.75110000604764,
+    "protocol_type": "tcp"
+  },
+  {
+    "index": 7,
+    "true_label": "snmpgetattack",
+    "perception_text": "A UDP connection to service 'private' lasted 0 seconds with 105 bytes sent and 146 bytes received. Connection flag: SF. In the past two seconds there were 2 connections to the same host (0% SYN error rate, 0% REJ error rate), and 2 connections to the same service (100% to the same service, 0% to different services). Login status: not logged in, 0 failed login attempts.",
+    "generated_reasoning": "The test was performed using a Windows NT 6.1 (NT6.1) operating system that was configured to run the following command:\n$ echo \"GET /var/ssh/host/\"\nThe results revealed that the server contained a number of different credentials as well as a number of different",
+    "latency_ms": 1424.2080999538302,
+    "protocol_type": "udp"
+  },
+  {
+    "index": 8,
+    "true_label": "processtable",
+    "protocol_type": "tcp",
+    "perception_text": "A TCP connection to service 'telnet' lasted 7428 seconds with 0 bytes sent and 44 bytes received. Connection flag: SF. In the past two seconds there were 1 connections to the same host (0% SYN error rate, 0% REJ error rate), and 1 connections to the same service (100% to the same service, 0% to different services). Login status: not logged in, 0 failed login attempts.",
+    "generated_reasoning": "Step-by-step security analysis:\nStep-by-step security analysis:\nStep-by-step security analysis:\nStep-by-step security analysis:\nStep-by-step security analysis:\nStep-by-step security analysis:\nStep-by-step",
+    "latency_ms": 2309.760800009826
+  },
+  {
+    "index": 9,
+    "true_label": "mscan",
+    "protocol_type": "tcp",
+    "perception_text": "A TCP connection to service 'telnet' lasted 0 seconds with 0 bytes sent and 0 bytes received. Connection flag: REJ. In the past two seconds there were 4 connections to the same host (0% SYN error rate, 100% REJ error rate), and 6 connections to the same service (25% to the same service, 100% to different services). Login status: not logged in, 0 failed login attempts.",
+    "generated_reasoning": "For the past two days the login data for the service has been changed to a different host. The first time the login information is changed was this one (2.5% REJ). The second time the login data is changed was this one (3.4% REJ). The data",
+    "latency_ms": 1560.5063999973936
+  },
+  {
+    "index": 10,
+    "true_label": "processtable",
+    "protocol_type": "tcp",
+    "perception_text": "A TCP connection to service 'telnet' lasted 8092 seconds with 0 bytes sent and 15 bytes received. Connection flag: SF. In the past two seconds there were 1 connections to the same host (0% SYN error rate, 0% REJ error rate), and 1 connections to the same service (100% to the same service, 0% to different services). Login status: not logged in, 0 failed login attempts.",
+    "generated_reasoning": "The following steps require a VPN session to be enabled.\nStep-by-step security analysis: The following steps require a VPN session to be enabled.\nStep-by-step security analysis: The following steps require a VPN session to be enabled.\nStep-by-step security analysis:",
+    "latency_ms": 1548.904199997196
+  },
+  {
+    "index": 11,
+    "true_label": "mscan",
+    "protocol_type": "tcp",
+    "perception_text": "A TCP connection to service 'pop_3' lasted 0 seconds with 0 bytes sent and 36 bytes received. Connection flag: RSTO. In the past two seconds there were 3 connections to the same host (0% SYN error rate, 100% REJ error rate), and 7 connections to the same service (33% to the same service, 100% to different services). Login status: logged in, 0 failed login attempts.",
+    "generated_reasoning": "Checking the connection status is a very simple and easy way to do it. When logging in, it will ask the command line to check the connection status. In the command line, there is an action that will try to check the connection status. If the connection status is not correct, it",
+    "latency_ms": 1536.6944000124931
+  },
+  {
+    "index": 12,
+    "true_label": "httptunnel",
+    "protocol_type": "tcp",
+    "perception_text": "A TCP connection to service 'other' lasted 0 seconds with 0 bytes sent and 0 bytes received. Connection flag: REJ. In the past two seconds there were 1 connections to the same host (0% SYN error rate, 100% REJ error rate), and 1 connections to the same service (100% to the same service, 0% to different services). Login status: not logged in, 0 failed login attempts.",
+    "generated_reasoning": "The following steps are taken to verify that the user has logged in.\nStep-by-step security analysis:\nBefore logging in, you should make sure you have logged in before logging in. You may need to add some other security functionality such as log-in. In order to get",
+    "latency_ms": 1536.0941000108141
+  },
+  {
+    "index": 13,
+    "true_label": "ps",
+    "protocol_type": "tcp",
+    "perception_text": "A TCP connection to service 'telnet' lasted 31 seconds with 197 bytes sent and 1608 bytes received. Connection flag: SF. In the past two seconds there were 1 connections to the same host (0% SYN error rate, 0% REJ error rate), and 1 connections to the same service (100% to the same service, 0% to different services). Login status: logged in, 0 failed login attempts.",
+    "generated_reasoning": "Step-by-step security analysis:\nStep-by-step security analysis:\nStep-by-step security analysis:\nStep-by-step security analysis:\nStep-by-step security analysis:\nStep-by-step security analysis:\nStep-by-step",
+    "latency_ms": 1551.2336999963736
+  },
+  {
+    "index": 14,
+    "true_label": "processtable",
+    "protocol_type": "tcp",
+    "perception_text": "A TCP connection to service 'telnet' lasted 8080 seconds with 0 bytes sent and 15 bytes received. Connection flag: SF. In the past two seconds there were 1 connections to the same host (0% SYN error rate, 0% REJ error rate), and 1 connections to the same service (100% to the same service, 0% to different services). Login status: not logged in, 0 failed login attempts.",
+    "generated_reasoning": "To do this you need to log in and log in to the server. You need to log in and log in to the server. You need to log in to the server. You need to log in to the server. You need to log in to the server. You need to log in",
+    "latency_ms": 1574.254999999539
+  },
+  {
+    "index": 15,
+    "true_label": "processtable",
+    "protocol_type": "tcp",
+    "perception_text": "A TCP connection to service 'telnet' lasted 8124 seconds with 0 bytes sent and 15 bytes received. Connection flag: SF. In the past two seconds there were 1 connections to the same host (0% SYN error rate, 0% REJ error rate), and 1 connections to the same service (100% to the same service, 0% to different services). Login status: not logged in, 0 failed login attempts.",
+    "generated_reasoning": "Since there is no way to authenticate with the internet, the password is stored locally. On this page, the attacker can access the private key stored locally on the same server.\nStep-by-step security analysis:\nAfter you've logged in and logged in to the same server,",
+    "latency_ms": 1542.3683999979403
+  },
+  {
+    "index": 16,
+    "true_label": "snmpguess",
+    "protocol_type": "udp",
+    "perception_text": "A UDP connection to service 'private' lasted 0 seconds with 48 bytes sent and 0 bytes received. Connection flag: SF. In the past two seconds there were 5 connections to the same host (0% SYN error rate, 0% REJ error rate), and 5 connections to the same service (100% to the same service, 0% to different services). Login status: not logged in, 0 failed login attempts.",
+    "generated_reasoning": "Open a webserver and log in to the port. Add a local IP and your IP. The IP is a public IP with a public IP.\nGo to the same server and log in to the port. Add a local IP and your IP. The IP is a public IP with a",
+    "latency_ms": 1562.586400003056
+  },
+  {
+    "index": 17,
+    "true_label": "processtable",
+    "protocol_type": "tcp",
+    "perception_text": "A TCP connection to service 'telnet' lasted 0 seconds with 0 bytes sent and 44 bytes received. Connection flag: S3. In the past two seconds there were 1 connections to the same host (100% SYN error rate, 0% REJ error rate), and 1 connections to the same service (100% to the same service, 0% to different services). Login status: not logged in, 0 failed login attempts.",
+    "generated_reasoning": "A TCP connection to service 'telnet' lasted 0 seconds with 0 bytes sent and 44 bytes received. Connection flag: S3. In the past two seconds there were 1 connections to the same host (100% SYN error rate, 0% REJ error rate), and 1 connections to the",
+    "latency_ms": 1526.5045999985887
+  },
+  {
+    "index": 18,
+    "true_label": "processtable",
+    "protocol_type": "tcp",
+    "perception_text": "A TCP connection to service 'telnet' lasted 7554 seconds with 0 bytes sent and 44 bytes received. Connection flag: SF. In the past two seconds there were 1 connections to the same host (0% SYN error rate, 0% REJ error rate), and 1 connections to the same service (100% to the same service, 0% to different services). Login status: not logged in, 0 failed login attempts.",
+    "generated_reasoning": "The following steps are required to complete the validation (and the output of the checkbox and the output of the checkbox) by clicking the \"checkbox\" button.\nIn this case the server is listening to your private message. If the server is listening to you, the server will see a",
+    "latency_ms": 1551.521400004276
+  },
+  {
+    "index": 19,
+    "true_label": "snmpguess",
+    "protocol_type": "udp",
+    "perception_text": "A UDP connection to service 'private' lasted 0 seconds with 43 bytes sent and 0 bytes received. Connection flag: SF. In the past two seconds there were 1 connections to the same host (0% SYN error rate, 0% REJ error rate), and 1 connections to the same service (100% to the same service, 0% to different services). Login status: not logged in, 0 failed login attempts.",
+    "generated_reasoning": "The following steps will help you to understand how to use the SSH key.\nStep-by-step security analysis:\nStep-by-step security analysis:\nStep-by-step security analysis:\nStep-by-step security analysis:\nStep-by-step security analysis:",
+    "latency_ms": 1572.1654999942984
+  },
+  {
+    "index": 20,
+    "true_label": "mscan",
+    "protocol_type": "tcp",
+    "perception_text": "A TCP connection to service 'imap4' lasted 0 seconds with 0 bytes sent and 44 bytes received. Connection flag: RSTO. In the past two seconds there were 3 connections to the same host (0% SYN error rate, 67% REJ error rate), and 3 connections to the same service (33% to the same service, 67% to different services). Login status: not logged in, 0 failed login attempts.",
+    "generated_reasoning": "Step-by-step authentication:\nStep-by-step authentication:\nStep-by-step authentication:\nStep-by-step authentication:\nStep-by-step authentication:\nStep-by-step authentication:\nStep-by-step authentication:\nStep-by",
+    "latency_ms": 1703.9779000042472
+  },
+  {
+    "index": 21,
+    "true_label": "apache2",
+    "protocol_type": "tcp",
+    "perception_text": "A TCP connection to service 'http' lasted 2079 seconds with 72564 bytes sent and 0 bytes received. Connection flag: RSTR. In the past two seconds there were 11 connections to the same host (0% SYN error rate, 100% REJ error rate), and 11 connections to the same service (100% to the same service, 0% to different services). Login status: logged in, 0 failed login attempts.",
+    "generated_reasoning": "On the login screen, the following is an example of the following:\nThe user interface is a normal browser, and the user interface is a web browser (i.e., a web browser). In an example, the user interface is a web browser (i.e., a web browser).",
+    "latency_ms": 1618.1043000106001
+  },
+  {
+    "index": 22,
+    "true_label": "mscan",
+    "protocol_type": "tcp",
+    "perception_text": "A TCP connection to service 'telnet' lasted 0 seconds with 0 bytes sent and 0 bytes received. Connection flag: S0. In the past two seconds there were 1 connections to the same host (100% SYN error rate, 0% REJ error rate), and 9 connections to the same service (100% to the same service, 0% to different services). Login status: not logged in, 0 failed login attempts.",
+    "generated_reasoning": "The following table shows the connection rate of each of the two services:\nConnected service: 0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",
+    "latency_ms": 1764.927299998817
+  },
+  {
+    "index": 23,
+    "true_label": "processtable",
+    "protocol_type": "tcp",
+    "perception_text": "A TCP connection to service 'telnet' lasted 7466 seconds with 0 bytes sent and 44 bytes received. Connection flag: SF. In the past two seconds there were 1 connections to the same host (0% SYN error rate, 0% REJ error rate), and 1 connections to the same service (100% to the same service, 0% to different services). Login status: not logged in, 0 failed login attempts.",
+    "generated_reasoning": "A TCP connection entered the server for 1.0 and 1.0.0.0 and was received with 0 bytes sent and 44 bytes received. Connection flag: SF. In the past two seconds there were 1 connections to the same host (0% SYN error rate, 0% REJ",
+    "latency_ms": 1688.756799994735
+  }
+]

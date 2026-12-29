@@ -1,0 +1,7 @@
+run_tag,metric,value
+run1,live_mean_ms,400.7599110006898
+run1,live_median_ms,365.60889999964274
+run1,live_p5_ms,292.37023000314366
+run1,live_p95_ms,599.3361799919512
+run1,older_logged_mean_ms,108.19934416477928
+run1,older_logged_median_ms,102.46580000966787

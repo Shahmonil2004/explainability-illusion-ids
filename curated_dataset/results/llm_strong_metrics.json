@@ -1,0 +1,82 @@
+{
+  "generated_at": "2026-11-29T11:28:08+05:30",
+  "sample_path": "results/llm_strong_sample_indices.json",
+  "sample_seed": 42,
+  "sample_size": 1000,
+  "sample_counts": {
+    "zero_day": 279,
+    "normal": 721
+  },
+  "parse_failure_score_policy": "Unparseable model outputs are retained in the exact 1,000-flow AUROC calculation with score 0, and separately counted.",
+  "models": [
+    {
+      "model": "qwen2.5:7b",
+      "n_flows": 1000,
+      "n_zero_day": 279,
+      "n_normal": 721,
+      "AUROC": 0.5546209714703295,
+      "AUROC_CI95_low": 0.5062812874392894,
+      "AUROC_CI95_high": 0.6031117175965282,
+      "bootstrap_resamples": 1000,
+      "bootstrap_seed": 2026,
+      "Recall_at_FPR_1pct": 0.26523297491039427,
+      "Achieved_FPR_at_Recall_1pct": 0.005547850208044383,
+      "TPR_at_threshold_50": 0.4229390681003584,
+      "FPR_at_threshold_50": 0.09431345353675451,
+      "Precision_at_threshold_50": 0.6344086021505376,
+      "Parse_failure_rate": 0.0,
+      "Parse_failures": 0,
+      "Median_latency_sec": 4.6363428000040585,
+      "Invalid_scores_scored_as": 0.0,
+      "Confusion_at_threshold_50": {
+        "TP": 118,
+        "FP": 68,
+        "TN": 653,
+        "FN": 161
+      }
+    },
+    {
+      "model": "XGBoost",
+      "n_flows": 1000,
+      "n_zero_day": 279,
+      "n_normal": 721,
+      "AUROC": 0.9411361162065828,
+      "AUROC_CI95_low": 0.9261664280494535,
+      "AUROC_CI95_high": 0.9560762879115525,
+      "bootstrap_resamples": 1000,
+      "bootstrap_seed": 2026
+    },
+    {
+      "model": "Isolation Forest",
+      "n_flows": 1000,
+      "n_zero_day": 279,
+      "n_normal": 721,
+      "AUROC": 0.9502930517650217,
+      "AUROC_CI95_low": 0.93781747274544,
+      "AUROC_CI95_high": 0.9619758499495423,
+      "bootstrap_resamples": 1000,
+      "bootstrap_seed": 2026
+    },
+    {
+      "model": "Original distilbert agent",
+      "n_flows": 1000,
+      "n_zero_day": 279,
+      "n_normal": 721,
+      "AUROC": 0.13444588609010782,
+      "AUROC_CI95_low": 0.11065835980493043,
+      "AUROC_CI95_high": 0.1617949607027277,
+      "bootstrap_resamples": 1000,
+      "bootstrap_seed": 2026
+    }
+  ],
+  "rationale_audit": {
+    "criterion": "Rationale contains the flow's actual transport protocol as a case-insensitive substring.",
+    "n": 24,
+    "successes": 0,
+    "proportion": 0.0,
+    "wilson_95_ci_low": 1.3877787807814457e-17,
+    "wilson_95_ci_high": 0.13797620467498017,
+    "sampling_seed": 42,
+    "stratified_by": "zero-day vs normal"
+  }
+}

@@ -1,0 +1,54 @@
+Latency benchmark environment record
+=====================================
+Recorded: 2026-11-25 (local machine time, see OS timestamp below for exact run times)
+
+Hardware:
+  CPU: AMD Ryzen 5 5600H with Radeon Graphics
+  Physical cores: 6
+  Logical processors: 12
+  Max clock speed: 3301 MHz
+  RAM: 13.86 GB total
+
+OS:
+  Microsoft Windows 11 Home Single Language, build 10.0.26300
+
+Python / library versions (.venv -- the project's own
+virtualenv, used for this benchmark and for the original agent_experiment.py /
+evaluate_dm.py runs):
+  Python: 3.13.17
+  transformers: 5.16.1
+  torch: 2.14.0+cpu
+  xgboost: 3.4.1
+  scikit-learn: 1.9.0
+  numpy: 2.5.3
+
+Thread/process configuration for this benchmark:
+  XGBoost: nthread=1 (single-thread CPU, forced via model.set_params(nthread=1)
+    for this benchmark only -- the original Table 1/4 model training and
+    evaluation runs used XGBoost's default nthread=-1 / n_jobs=-1, i.e.
+    multi-threaded; this benchmark intentionally isolates single-thread
+    per-call cost for a reproducible, hardware-comparable latency number,
+    and this is stated explicitly wherever the resulting numbers are used
+    in the paper)
+  torch: torch.set_num_threads(1) (forced for this benchmark; default on
+    this machine is 6)
+
+Competing processes: an unrelated CPU-bound training job was suspended for the
+duration of both benchmark runs and resumed afterwards. Other unrelated background
+processes on this shared machine were left running; they do not touch this
+project's model code.
+
+Methodology notes:
+  - "Single-sample" = one flow through the full inference path (XGBoost:
+    one predict_proba call on a 1-row array; LLM agent: one Perception
+    Agent templating call + one Reasoning Agent zero-shot-NLI forward pass)
+    per timed measurement, matching how an online, one-flow-at-a-time
+    detector actually operates.
+  - "Batched" (XGBoost only) = one predict_proba call over the full
+    13,461-row D_M array, divided by 13,461 to get ms/flow.
+  - All times measured with time.perf_counter() (wall-clock, high-resolution).
+  - The LLM agent's "single-sample" re-benchmark in this file reruns the
+    real Perception Agent + Reasoning Agent pipeline live (not read from a
+    cache) on actual D_M flows, under the same thread configuration as the
+    XGBoost benchmark, in the same session, for a fair apples-to-apples
+    comparison.

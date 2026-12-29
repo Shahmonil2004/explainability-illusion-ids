@@ -1,0 +1,68 @@
+{
+  "n_rationales": 24,
+  "criteria": {
+    "actual_protocol_mention": {
+      "criterion": "Rationale contains the actual transport protocol as a case-insensitive substring, matching the paper's existing protocol.",
+      "successes": 0,
+      "denominator": 24,
+      "wilson_95_ci": [
+        1.3877787807814457e-17,
+        0.13797620467498017
+      ],
+      "source": "results/llm_strong_rationale_audit.csv"
+    },
+    "at_least_one_true_flow_fact": {
+      "criterion": "At least one checkable cited flow fact matches the observed raw field. Qualitative words use predeclared Q25/Q75 thresholds over the exact 1,000-row sample; ambiguous claims are listed for manual review.",
+      "successes": 24,
+      "denominator": 24,
+      "wilson_95_ci": [
+        0.8620237953250198,
+        1.0
+      ],
+      "thresholds": {
+        "duration": {
+          "q25": 0.0,
+          "q75": 0.0
+        },
+        "total_bytes": {
+          "q25": 90.0,
+          "q75": 3126.25
+        },
+        "byte_disparity_log": {
+          "q25": 0.5479233805128663,
+          "q75": 3.367177729049296
+        },
+        "count": {
+          "q25": 1.0,
+          "q75": 14.0
+        },
+        "srv_count": {
+          "q25": 2.0,
+          "q75": 18.0
+        },
+        "rerror_rate": {
+          "q25": 0.0,
+          "q75": 0.0
+        },
+        "serror_rate": {
+          "q25": 0.0,
+          "q75": 0.0
+        }
+      },
+      "manual_review_cases": 18,
+      "manual_review_csv": "results/llm_strong_rationale_manual_review.csv"
+    }
+  },
+  "normal_flows_with_scan_probe_or_malicious_language": {
+    "successes": 17,
+    "denominator": 17,
+    "matched_terms": [
+      "malicious",
+      "probe",
+      "probing",
+      "scan",
+      "scanning"
+    ]
+  },
+  "saved_fact_audit_csv": "results/llm_strong_rationale_fact_audit.csv"
+}

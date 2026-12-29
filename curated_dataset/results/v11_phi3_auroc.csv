@@ -1,0 +1,4 @@
+variant,subset,n,n_attack,AUROC,n_parsed_json,n_fallback_keyword,n_fallback_default
+P1_zero_shot,all,500,139,0.7921341597082444,500,0,0
+P2_cot,all,500,139,0.4582693955638813,406,34,60
+P2_cot,parsed_json_only,406,119,0.4414253506280561,406,0,0

@@ -1,0 +1,14 @@
+# Python 3.13.17. The CPU build of torch was used:
+#   pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cpu
+numpy==2.5.3
+pandas==3.0.5
+scikit-learn==1.9.0
+scipy==1.18.1
+xgboost==3.4.1
+joblib==1.6.0
+matplotlib==3.11.1
+seaborn==0.13.2
+torch==2.14.0+cpu
+transformers==5.16.1
+ollama==0.6.3
+pyarrow==26.0.0

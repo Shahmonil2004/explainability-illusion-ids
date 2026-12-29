@@ -1,0 +1,9 @@
+run_tag,metric,value
+run2,single_mean_ms,0.401248439331539
+run2,single_median_ms,0.3333500062581152
+run2,single_p5_ms,0.27699501370079815
+run2,single_p95_ms,0.5892450048122556
+run2,single_median_of_batch_medians_ms,0.3357999958097935
+run2,batched_median_ms,0.0036485810875628343
+run2,batched_min_ms,0.0033750241443757808
+run2,batched_max_ms,0.004743332588723725

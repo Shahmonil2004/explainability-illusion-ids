@@ -1,0 +1,18 @@
+attack_type,n_flows,XGBoost_recall,IsolationForest_recall,LLM_recall (reused cached predictions)
+mscan,996,0.4699,0.9578,0.2018
+apache2,737,0.8657,0.8548,0.6106
+processtable,685,0.2263,0.5927,0.127
+snmpguess,331,0.0,0.0,0.0544
+saint,319,1.0,0.9373,0.0219
+mailbomb,293,0.0,0.0,0.529
+snmpgetattack,178,0.0,0.0,0.1573
+httptunnel,133,0.015,0.8421,0.0376
+named,17,0.1765,0.2353,0.4706
+ps,15,0.1333,0.1333,0.5333
+sendmail,14,0.0,0.0,0.7857
+xterm,13,0.2308,0.4615,0.8462
+xlock,9,0.0,0.0,0.7778
+xsnoop,4,0.25,0.25,0.75
+sqlattack,2,0.0,0.0,1.0
+udpstorm,2,1.0,0.0,0.0
+worm,2,0.0,0.0,0.5

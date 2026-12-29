@@ -1,0 +1,11 @@
+Copyright (c) 2026 Monil Shah
+
+The curated data in this folder (identifiers, predictions, model outputs and
+result tables produced by the authors) is licensed under the Creative Commons
+Attribution 4.0 International License (CC BY 4.0).
+SPDX-License-Identifier: CC-BY-4.0
+Legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+This license does not cover NSL-KDD or UNSW-NB15. Attack labels, and the few
+flow attributes or flow descriptions quoted from them in some files, remain
+under the terms of the original datasets (see DATA_README.md).
